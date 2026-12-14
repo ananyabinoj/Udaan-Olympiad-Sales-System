@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Employee Profile - Sales Management System</title>
+<!-- Tailwind CSS CDN with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration for Custom Colors -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'sales-blue': '#1e3a8a',
+            'sales-gold': '#fbbf24',
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom Styles for UI Enhancements -->
+<style data-purpose="custom-styling">
+    body {
+      background-color: #f3f4f6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .profile-gradient {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+    }
+    .nav-active {
+      color: #fbbf24;
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen">
+<!-- BEGIN: Header Section -->
+<header class="profile-gradient text-white pt-10 pb-16 px-6 rounded-b-[2.5rem] shadow-lg">
+<div class="flex flex-col items-center">
+<!-- Profile Image Container -->
+<div class="relative mb-4">
+<div class="w-24 h-24 rounded-full border-4 border-sales-gold overflow-hidden bg-gray-200">
+<img alt="Employee Photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaoZ83fwCtmDLIliq7q_nL8soKxu2nIkWXcQAjFyzkHzNeMLdovnbsyi_5HlzgUrOJXErl2We4nzGccbzJdWaJ_kzoeUfEBbfTehsdC0tbcSttrSDan7yPyBlLkE1ZocNPbCl_qfec2asJKxGD7mE0y8lTwAUZGvL5UyKY8HYYYlNSz8fwUUGvSEqvmnlBk3WTKrW-X4RRB8Tv--XZ0Vg-Uuf4rHWc8U6Qlow2-AkTYYA5HucUw29Sft09TZwSRukfIj-EKVD7M2s"/>
+</div>
+</div>
+<!-- Employee Info -->
+<div class="text-center" data-purpose="employee-identity">
+<h1 class="text-2xl font-bold">Alexander Wright</h1>
+<p class="text-blue-100 text-sm opacity-90">Employee ID: SMS-99281</p>
+<div class="mt-2 inline-flex items-center px-3 py-1 bg-sales-gold text-sales-blue rounded-full text-xs font-bold uppercase tracking-wide">
+          Region: North East
+        </div>
+</div>
+</div>
+</header>
+<!-- END: Header Section -->
+<!-- BEGIN: Main Content Area -->
+<main class="flex-grow px-6 -mt-8 mb-24">
+<!-- BEGIN: Stats Grid -->
+<section class="grid grid-cols-1 gap-4 mb-8" data-purpose="performance-stats">
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between">
+<div>
+<p class="text-gray-500 text-xs uppercase font-semibold">Total Visits</p>
+<p class="text-2xl font-bold text-sales-blue">128</p>
+</div>
+<div class="bg-blue-50 p-3 rounded-xl">
+<svg class="h-6 w-6 text-sales-blue" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between">
+<div>
+<p class="text-gray-500 text-xs uppercase font-semibold">Total Orders</p>
+<p class="text-2xl font-bold text-sales-blue">42</p>
+</div>
+<div class="bg-amber-50 p-3 rounded-xl">
+<svg class="h-6 w-6 text-sales-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between">
+<div>
+<p class="text-gray-500 text-xs uppercase font-semibold">Payments Collected</p>
+<p class="text-2xl font-bold text-sales-blue">$12,450</p>
+</div>
+<div class="bg-green-50 p-3 rounded-xl">
+<svg class="h-6 w-6 text-green-600" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+</section>
+<!-- END: Stats Grid -->
+<!-- BEGIN: Action Buttons -->
+<section class="space-y-4" data-purpose="user-actions">
+<button class="w-full bg-white text-sales-blue font-bold py-4 rounded-2xl shadow-sm border border-blue-100 flex items-center justify-center space-x-2 active:bg-blue-50 transition-colors">
+<svg class="h-5 w-5" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span>Edit Profile</span>
+</button>
+<button class="w-full bg-red-50 text-red-600 font-bold py-4 rounded-2xl shadow-sm border border-red-100 flex items-center justify-center space-x-2 active:bg-red-100 transition-colors">
+<svg class="h-5 w-5" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span>Logout</span>
+</button>
+</section>
+<!-- END: Action Buttons -->
+</main>
+<!-- END: Main Content Area -->
+<!-- BEGIN: Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-4 py-3 shadow-[0_-4px_10px_rgba(0,0,0,0.05)]" data-purpose="mobile-navigation">
+<div class="flex justify-between items-center max-w-lg mx-auto">
+<!-- Dashboard -->
+<a class="flex flex-col items-center text-gray-400" href="#">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span class="text-[10px] mt-1 font-medium">Dashboard</span>
+</a>
+<!-- Schools -->
+<a class="flex flex-col items-center text-gray-400" href="#">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span class="text-[10px] mt-1 font-medium">Schools</span>
+</a>
+<!-- Orders -->
+<a class="flex flex-col items-center text-gray-400" href="#">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span class="text-[10px] mt-1 font-medium">Orders</span>
+</a>
+<!-- Payments -->
+<a class="flex flex-col items-center text-gray-400" href="#">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span class="text-[10px] mt-1 font-medium">Payments</span>
+</a>
+<!-- Profile (Active) -->
+<a class="flex flex-col items-center nav-active" href="#">
+<svg class="h-6 w-6" fill="currentColor" viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" fill-rule="evenodd"></path>
+</svg>
+<span class="text-[10px] mt-1 font-bold">Profile</span>
+</a>
+</div>
+</nav>
+<!-- END: Bottom Navigation -->
+</body></html>

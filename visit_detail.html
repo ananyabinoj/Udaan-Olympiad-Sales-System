@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>School Visit - Sales Management System</title>
+<!-- Tailwind CSS v3 with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandBlue: '#1E3A8A', // Deep Blue
+            brandGold: '#D4AF37', // Gold
+            brandGoldLight: '#F4E0A1',
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom Typography and iOS specific styling -->
+<style data-purpose="custom-layout">
+    body {
+      background-color: #f8fafc;
+      -webkit-tap-highlight-color: transparent;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .safe-area-bottom {
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    /* Enhance button press feedback for mobile */
+    button:active {
+      transform: scale(0.98);
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen">
+<!-- BEGIN: NavigationHeader -->
+<header class="bg-brandBlue text-white p-4 sticky top-0 z-50 shadow-md">
+<div class="flex items-center justify-between">
+<button aria-label="Back" class="p-2 -ml-2">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<h1 class="text-lg font-bold">Active Visit</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</div>
+</header>
+<!-- END: NavigationHeader -->
+<main class="flex-grow p-4 space-y-6">
+<!-- BEGIN: SchoolDetailsCard -->
+<section class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden" data-purpose="school-info">
+<div class="p-4 border-l-4 border-brandGold">
+<div class="flex justify-between items-start">
+<h2 class="text-xl font-bold text-brandBlue">St. Xavier's International School</h2>
+<!-- GPS Location Status Indicator -->
+<div class="flex items-center space-x-1 bg-green-50 px-2 py-1 rounded-full border border-green-200">
+<span class="h-2 w-2 bg-green-500 rounded-full animate-pulse"></span>
+<span class="text-[10px] font-bold text-green-700 uppercase">GPS Active</span>
+</div>
+</div>
+<p class="text-slate-500 text-sm mt-1">123 Education Lane, North Block, City Central</p>
+<div class="mt-4 flex items-center text-xs text-slate-400 border-t pt-3">
+<svg class="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span>Visit started at 10:45 AM</span>
+</div>
+</div>
+</section>
+<!-- END: SchoolDetailsCard -->
+<!-- BEGIN: InputSection -->
+<section class="space-y-4">
+<!-- Notes Input -->
+<div data-purpose="visit-notes">
+<label class="block text-sm font-semibold text-slate-700 mb-2" for="visit-notes">Visit Notes</label>
+<textarea class="w-full rounded-xl border-slate-300 shadow-sm focus:border-brandBlue focus:ring focus:ring-brandBlue focus:ring-opacity-20 text-base" id="visit-notes" placeholder="Enter details about the meeting, faculty feedback, or requirements..." rows="5"></textarea>
+</div>
+<!-- Photo Upload -->
+<div data-purpose="media-upload">
+<button class="w-full flex items-center justify-center space-x-2 py-4 border-2 border-dashed border-slate-300 rounded-xl bg-slate-50 text-slate-600 active:bg-slate-100">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span class="font-medium">Upload Visit Photo</span>
+</button>
+</div>
+</section>
+<!-- END: InputSection -->
+<!-- BEGIN: QuickActions -->
+<section class="grid grid-cols-2 gap-4">
+<button class="flex flex-col items-center justify-center p-4 bg-white border border-brandGold rounded-xl text-brandBlue shadow-sm active:bg-brandGoldLight/20">
+<div class="bg-brandGold/10 p-3 rounded-full mb-2">
+<svg class="h-6 w-6 text-brandGold" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<span class="font-bold text-sm">Add Order</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-white border border-brandGold rounded-xl text-brandBlue shadow-sm active:bg-brandGoldLight/20">
+<div class="bg-brandGold/10 p-3 rounded-full mb-2">
+<svg class="h-6 w-6 text-brandGold" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<span class="font-bold text-sm">Record Payment</span>
+</button>
+</section>
+<!-- END: QuickActions -->
+</main>
+<!-- BEGIN: FooterAction -->
+<footer class="p-4 bg-white border-t border-slate-200 safe-area-bottom">
+<button class="w-full bg-brandBlue text-brandGold py-4 rounded-xl font-black text-lg shadow-lg uppercase tracking-wider flex items-center justify-center" id="complete-visit-btn">
+<svg class="h-6 w-6 mr-2" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+      Mark Visit Complete
+    </button>
+</footer>
+<!-- END: FooterAction -->
+<script data-purpose="event-handlers">
+    // Simplified interaction feedback
+    document.getElementById('complete-visit-btn').addEventListener('click', function() {
+      if(confirm('Are you sure you want to finalize this visit?')) {
+        this.innerHTML = 'Processing...';
+        this.disabled = true;
+        this.classList.add('opacity-50');
+      }
+    });
+  </script>
+</body></html>

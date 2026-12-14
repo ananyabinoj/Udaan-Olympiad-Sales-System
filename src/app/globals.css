@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f9fafb;
+  --foreground: #111827;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui;
+  --font-mono: var(--font-geist-mono), ui-monospace;
+  
+  --color-iase-blue: #1e40af;
+  --color-iase-gold: #d4af37;
+  --color-iase-light-blue: #f0f7ff;
+  --color-brand-blue: #1E3A8A;
+  --color-brand-gold: #D4AF37;
+  --color-brand-light-blue: #EFF6FF;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Custom transitions and glassmorphism helpers */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
